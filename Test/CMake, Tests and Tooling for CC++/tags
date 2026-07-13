@@ -1,0 +1,27 @@
+# 0.) Create Source and CMakeLists.txt
+# 1.) mkdir build
+# 2.) cd build
+# 3.) cmake ..  one level above -  Generting the Build Files / Configure the Project
+# 4.) cmake --build .
+# 5.) ./Executable
+
+
+
+
+Doxygen is a documentation generator and static analysis tool for software source trees.
+doxygen is a specialized tool for generating documentation
+The doxygen tool produces HTML files.
+Doxygen is a documentation generator that is commonly used for documenting source code in software development projects.
+
+git clone https://github.com/doxygen/doxygen.git
+cd doxygen
+
+Unit testing is part of functional testing, i. e. the correctness of the code is checked. Individual functions/methods are usually tested.
+
+A unit test is divided into three parts: Arrange (test setup), Act (call the method), Assert(check the result).
+
+An assertion is where the test condition is checked. They are fatal (ASSERT) or non-fatal(EXPECT).
+
+There are special assertions for strings.
+
+Assertions can be used to check if an exception was thrown, or what type of exception was thrown.

@@ -1,0 +1,30 @@
+Start testing: Dec 02 18:12 W. Europe Standard Time
+----------------------------------------------------------
+2/2 Testing: factorial_sample_test.sample_test1
+2/2 Test: factorial_sample_test.sample_test1
+Command: "C:/Capgemini/CMake, Tests and Tooling for CC++/build/tests/executable_test.exe" "--gtest_filter=factorial_sample_test.sample_test1" "--gtest_also_run_disabled_tests"
+Directory: C:/Capgemini/CMake, Tests and Tooling for CC++/build/tests
+"factorial_sample_test.sample_test1" start time: Dec 02 18:12 W. Europe Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = factorial_sample_test.sample_test1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from factorial_sample_test
+[ RUN      ] factorial_sample_test.sample_test1
+[       OK ] factorial_sample_test.sample_test1 (0 ms)
+[----------] 1 test from factorial_sample_test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"factorial_sample_test.sample_test1" end time: Dec 02 18:12 W. Europe Standard Time
+"factorial_sample_test.sample_test1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 02 18:12 W. Europe Standard Time

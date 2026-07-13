@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/Capgemini/CMake, Tests and Tooling for CC++/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -I\"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googlemock/include\" -I\"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googlemock\" -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest/include\" -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest\" -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o googletest\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c \"C:\\Capgemini\\CMake, Tests and Tooling for CC++\\googletest\\googlemock\\src\\gmock-all.cc\"",
+  "file": "C:\\Capgemini\\CMake, Tests and Tooling for CC++\\googletest\\googlemock\\src\\gmock-all.cc",
+  "output": "googletest\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj"
+},
+{
+  "directory": "C:/Capgemini/CMake, Tests and Tooling for CC++/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googlemock/include\" -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googlemock\" -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest/include\" -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest\" -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o googletest\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c \"C:\\Capgemini\\CMake, Tests and Tooling for CC++\\googletest\\googlemock\\src\\gmock_main.cc\"",
+  "file": "C:\\Capgemini\\CMake, Tests and Tooling for CC++\\googletest\\googlemock\\src\\gmock_main.cc",
+  "output": "googletest\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj"
+},
+{
+  "directory": "C:/Capgemini/CMake, Tests and Tooling for CC++/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -I\"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest/include\" -I\"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest\" -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o googletest\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c \"C:\\Capgemini\\CMake, Tests and Tooling for CC++\\googletest\\googletest\\src\\gtest-all.cc\"",
+  "file": "C:\\Capgemini\\CMake, Tests and Tooling for CC++\\googletest\\googletest\\src\\gtest-all.cc",
+  "output": "googletest\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj"
+},
+{
+  "directory": "C:/Capgemini/CMake, Tests and Tooling for CC++/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest/include\" -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest\" -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o googletest\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c \"C:\\Capgemini\\CMake, Tests and Tooling for CC++\\googletest\\googletest\\src\\gtest_main.cc\"",
+  "file": "C:\\Capgemini\\CMake, Tests and Tooling for CC++\\googletest\\googletest\\src\\gtest_main.cc",
+  "output": "googletest\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj"
+},
+{
+  "directory": "C:/Capgemini/CMake, Tests and Tooling for CC++/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest/include\" -isystem \"C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest\" -g -std=c++17 -o tests\\CMakeFiles\\executable_test.dir\\test_main.cc.obj -c \"C:\\Capgemini\\CMake, Tests and Tooling for CC++\\tests\\test_main.cc\"",
+  "file": "C:\\Capgemini\\CMake, Tests and Tooling for CC++\\tests\\test_main.cc",
+  "output": "tests\\CMakeFiles\\executable_test.dir\\test_main.cc.obj"
+},
+{
+  "directory": "C:/Capgemini/CMake, Tests and Tooling for CC++/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=c++17 -o src\\CMakeFiles\\Library.dir\\my_lib.cc.obj -c \"C:\\Capgemini\\CMake, Tests and Tooling for CC++\\src\\my_lib.cc\"",
+  "file": "C:\\Capgemini\\CMake, Tests and Tooling for CC++\\src\\my_lib.cc",
+  "output": "src\\CMakeFiles\\Library.dir\\my_lib.cc.obj"
+},
+{
+  "directory": "C:/Capgemini/CMake, Tests and Tooling for CC++/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=c++17 -o app\\CMakeFiles\\Executable.dir\\main.cc.obj -c \"C:\\Capgemini\\CMake, Tests and Tooling for CC++\\app\\main.cc\"",
+  "file": "C:\\Capgemini\\CMake, Tests and Tooling for CC++\\app\\main.cc",
+  "output": "app\\CMakeFiles\\Executable.dir\\main.cc.obj"
+}
+]

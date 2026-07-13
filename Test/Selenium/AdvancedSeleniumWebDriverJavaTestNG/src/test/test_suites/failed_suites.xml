@@ -1,0 +1,62 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="login_failed_test" verbose="1" parallel="tests" thread-count="4">
+
+    <test name="login_using_chrome">
+        <parameter name="username" value="incorrectUsername"/>
+        <parameter name="password" value="SuperSecretPassword!"/>
+        <parameter name="expectedMessage" value="Your username is invalid!"/>
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="org.AdvancedSelenium.login.FailedLogin">
+            </class>
+        </classes>
+    </test>
+
+    <test name="login_using_firefox">
+        <parameter name="username" value="incorrectUsername"/>
+        <parameter name="password" value="SuperSecretPassword!"/>
+        <parameter name="expectedMessage" value="Your username is invalid!"/>
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="org.AdvancedSelenium.login.FailedLogin">
+            </class>
+        </classes>
+    </test>
+
+    <test name="test_incorrect_password_chrome">
+        <parameter name="username" value="tomsmith"/>
+        <parameter name="password" value="incorrectPassword"/>
+        <parameter name="expectedMessage" value="Your password is invalid!"/>
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="org.AdvancedSelenium.login.FailedLogin">
+            </class>
+        </classes>
+    </test>
+
+    <test name="test_incorrect_password_firefox">
+        <parameter name="username" value="tomsmith"/>
+        <parameter name="password" value="incorrectPassword"/>
+        <parameter name="expectedMessage" value="Your password is invalid!"/>
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="org.AdvancedSelenium.login.FailedLogin">
+            </class>
+        </classes>
+    </test>
+
+</suite>
+
+
+
+
+
+
+
+
+
+
+
+
+

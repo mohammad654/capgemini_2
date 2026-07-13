@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20231128-2152-Experimental"
+	Name="(empty)"
+	Generator="ctest-3.27.7"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="Windows"
+	Hostname="l-nl-5cg1236bsw"
+	OSRelease=" Professional"
+	OSVersion=" (Build 22621)"
+	OSPlatform="AMD64"
+	Is64Bits="1"
+	VendorString=""
+	VendorID="Unknown Manufacturer"
+	FamilyID="0"
+	ModelID="0"
+	ProcessorCacheSize="0"
+	NumberOfLogicalCPU="8"
+	NumberOfPhysicalCPU="4"
+	TotalVirtualMemory="17181"
+	TotalPhysicalMemory="16157"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="2208"
+	>
+	<Testing>
+		<StartDateTime>Nov 28 22:55 W. Europe Standard Time</StartDateTime>
+		<StartTestTime>1701208521</StartTestTime>
+		<TestList>
+			<Test>./tests/AllTestsIn</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>AllTestsIn</Name>
+			<Path>./tests</Path>
+			<FullName>./tests/AllTestsIn</FullName>
+			<FullCommandLine>"C:\Capgemini\CMake, Tests and Tooling for CC++\build\tests\executable_test.exe"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.130413</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>"C:\Capgemini\CMake, Tests and Tooling for CC++\build\tests\executable_test.exe"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNkE1PwzAMhu/9FT6uGk3hisQBBcQB8aFunKpqCp0XRSR2laTw92mWaepAiL0ny37s13YzEhnS4JShRQk7zw7kdS3VoNEZMrV8Uh94AWsMMYCiLayZberYsQcpl8taM2uLcQLmYfB9rVO0SaNF3xftzVEdNAffK0hM9j3EYTQRRdFWR3XwYPld2VxH+jSeySFNLMZqHH7A85lBucHiZr9IrwIWLTRvz7BX96sqZomJzHp5/IeExSW4UJ6/RG6AyFHZsjjv0ojKV1v+otM//vU/8IrEqc90z+vtanV/ly7PrCi+AR19pO0=</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<EndDateTime>Nov 28 22:55 W. Europe Standard Time</EndDateTime>
+		<EndTestTime>1701208522</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

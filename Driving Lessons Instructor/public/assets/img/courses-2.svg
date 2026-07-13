@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#198754;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#146c43;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#grad2)"/>
+  <circle cx="200" cy="100" r="50" fill="white" opacity="0.3"/>
+  <text x="200" y="180" font-size="24" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Highway Driving</text>
+  <text x="200" y="210" font-size="16" text-anchor="middle" fill="white" opacity="0.9" font-family="Arial">Advanced highway techniques</text>
+  <line x1="80" y1="260" x2="320" y2="260" stroke="white" stroke-width="3" opacity="0.4"/>
+</svg>

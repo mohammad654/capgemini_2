@@ -1,0 +1,17 @@
+# ninja log v5
+16582	17322	7229116005971976	lib/libgmock.a	707ebaac852660d1
+2767	6527	7233193446589680	tests/executable_test[1]_tests.cmake	16012fc369d5ea93
+2767	6527	7233193446589680	tests/executable_test.exe	16012fc369d5ea93
+131	1349	7233157921415774	app/CMakeFiles/Executable.dir/main.cc.obj	110434b7160b5080
+16648	17265	7229116005732993	lib/libgtest_main.a	337960a8dfe9198f
+135	4946	7229115882551542	googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	d1398ea6c2902fd3
+196	15715	7229115990072715	googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	6e2360da9451cf83
+36	2765	7233193409018913	tests/CMakeFiles/executable_test.dir/test_main.cc.obj	14b9b38933bb73c3
+15727	16581	7229115998938824	lib/libgtest.a	7e7556e636df1454
+297	4597	7229115879005740	googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	41f8edca174ca355
+1360	1967	7233174502323829	app/Executable.exe	79f7e47ce0ba7097
+67	852	7233174492044807	src/CMakeFiles/Library.dir/my_lib.cc.obj	955beb2fe67cc4df
+17323	17893	7229116012054778	lib/libgmock_main.a	cc038057f0e344e0
+853	1359	7233174497119041	src/libLibrary.a	ba85b4814256f9a7
+80	7430	7229115907343480	googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	60ab8c73a91114cc
+2767	6527	7233193446589680	C:/Capgemini/CMake, Tests and Tooling for CC++/build/tests/executable_test[1]_tests.cmake	16012fc369d5ea93

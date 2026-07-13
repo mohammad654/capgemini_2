@@ -1,0 +1,400 @@
+/* Carousel Styles */
+.carousel {
+  position: relative;
+  background: #000;
+
+  .carousel-inner {
+    position: relative;
+    height: 600px;
+  }
+
+  .carousel-item {
+    position: relative;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .carousel-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .carousel-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(13, 110, 253, 0.3) 0%, rgba(0, 0, 0, 0.5) 100%);
+    z-index: 1;
+  }
+
+  .carousel-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 100%;
+    max-width: 900px;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 60px 40px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    text-align: center;
+
+    h6 {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-weight: 700;
+      line-height: 1.2;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+    }
+
+    p {
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+      font-weight: 500;
+    }
+
+    .btn {
+      transition: all 0.3s ease;
+      
+      &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+    }
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 60px;
+    height: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(13, 110, 253, 0.7);
+    border-radius: 50%;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+
+    &:hover {
+      opacity: 1;
+      background: rgba(13, 110, 253, 1);
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      width: 30px;
+      height: 30px;
+    }
+  }
+
+  .carousel-control-prev {
+    left: 20px;
+  }
+
+  .carousel-control-next {
+    right: 20px;
+  }
+
+  @media (max-width: 768px) {
+    .carousel-inner {
+      height: 400px;
+    }
+
+    .carousel-item {
+      height: 400px;
+    }
+
+    .carousel-caption {
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.6);
+
+      h1 {
+        font-size: 28px !important;
+      }
+
+      p {
+        font-size: 14px !important;
+      }
+
+      .btn {
+        padding: 10px 20px !important;
+        font-size: 13px;
+      }
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+      width: 50px;
+      height: 50px;
+    }
+  }
+}
+
+
+/* Facts Section */
+.facts {
+  background: #f8f9fa;
+  margin-top: -100px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Courses Items */
+.courses-item {
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  background: white;
+
+  &:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transform: translateY(-10px);
+  }
+
+  .position-relative {
+    overflow: hidden;
+
+    img {
+      transition: transform 0.3s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.05);
+    }
+  }
+}
+
+.package-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(13, 110, 253, 0.14);
+
+  .btn {
+    border-width: 2px;
+  }
+}
+
+.package-card-featured {
+  border-color: rgba(13, 110, 253, 0.4);
+  box-shadow: 0 14px 34px rgba(13, 110, 253, 0.2);
+}
+
+.discount-badge {
+  align-self: flex-start;
+  background: #0d6efd;
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+}
+
+.picked-badge {
+  display: inline-block;
+  margin-top: 0.6rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.price-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.price-current {
+  font-size: 1.9rem;
+  line-height: 1;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.price-old {
+  font-size: 1rem;
+  color: #6c757d;
+  text-decoration: line-through;
+}
+
+.package-features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.7rem;
+    color: #334155;
+
+    &::before {
+      content: '\\f00c';
+      font-family: 'Font Awesome 5 Free';
+      font-weight: 900;
+      position: absolute;
+      left: 0;
+      top: 1px;
+      color: #0d6efd;
+      font-size: 0.82rem;
+    }
+  }
+}
+
+.courses-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(13, 110, 253, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+
+  &:hover {
+    opacity: 1;
+  }
+
+  a {
+    color: white;
+  }
+}
+
+/* Button Styles */
+.btn-lg-square {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+
+  &.bg-primary {
+    background-color: #0d6efd !important;
+  }
+}
+
+/* Form Styles */
+form {
+  .form-control,
+  .form-floating > .form-control {
+    background-color: white;
+    border: none;
+    color: #333;
+
+    &::placeholder {
+      color: #999;
+    }
+
+    &:focus {
+      border-color: #0d6efd;
+      box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    }
+  }
+
+  label {
+    color: #666;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .carousel-item {
+    min-height: 300px;
+  }
+
+  .carousel-caption h1 {
+    font-size: 2rem !important;
+  }
+
+  .display-6 {
+    font-size: 1.5rem !important;
+  }
+}
+
+/* FAQ */
+.faq-section {
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+}
+
+.faq-item {
+  background: #fff;
+  border: 1px solid rgba(13, 110, 253, 0.12);
+  border-radius: 12px;
+  padding: 1.25rem 1.3rem;
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.06);
+
+  &.open {
+    border-color: rgba(13, 110, 253, 0.35);
+    box-shadow: 0 14px 28px rgba(13, 110, 253, 0.12);
+
+    .faq-content {
+      max-height: 280px;
+      opacity: 1;
+      margin-top: 0.8rem;
+    }
+
+    .faq-toggle {
+      background: #0d6efd;
+      color: #fff;
+    }
+  }
+}
+
+.faq-trigger {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  padding: 0;
+  cursor: pointer;
+}
+
+.faq-question {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.faq-toggle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(13, 110, 253, 0.28);
+  color: #0d6efd;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.25s ease;
+}
+
+.faq-content {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  margin-top: 0;
+  transition: max-height 0.35s ease, opacity 0.25s ease, margin-top 0.25s ease;
+}
+
+.faq-answer {
+  color: #475569;
+  line-height: 1.7;
+}

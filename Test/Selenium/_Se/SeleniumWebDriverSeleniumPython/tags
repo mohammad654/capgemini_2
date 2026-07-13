@@ -1,0 +1,35 @@
+
+
+https://github.com/dimashyshkin/selenium-python/tree/main
+py -m pip --version
+py -m pip install --user virtualenv
+py -m venv python_selenium_venv
+where python
+cd SeleniumWebDriverSeleniumPython\python_selenium_venv\Scripts
+.\activate
+cd ..
+.\activate SeleniumWebDriverSeleniumPython\python_selenium_venv\Scripts :                   pip install selenium
+https://www.selenium.dev/documentation/webdriver/getting_started/install_library/
+ pip list
+
+# (python_selenium_venv) PS C:\Capgemini\Test\Selenium\SeleniumWebDriverSeleniumPython>      pip install webdriver_manager
+# (python_selenium_venv) PS C:\Capgemini\Test\Selenium\SeleniumWebDriverSeleniumPython> py index.py
+
+
+https://docs.pytest.org/en/7.1.x/getting-started.html#get-started
+pip install -U pytest
+pytest --version
+pytest
+
+pytest index.py
+pytest login_test.py
+
+pytest -m login_suite 
+
+pytest -k "login_successful_suite"  
+pytest -k "math_suite"  
+
+
+
+pip install pytest-html
+pytest --html=reports/report.html

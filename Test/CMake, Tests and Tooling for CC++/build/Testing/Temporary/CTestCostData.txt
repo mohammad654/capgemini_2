@@ -1,0 +1,13 @@
+AllTestsIn 3 0.608158
+sample_test_case.sample_test 5 0.146542
+sample_test_case1.sample_test1 1 0.152519
+factorial__sample_test.sample_test1 1 0.134218
+factorial_sample_test.sample_test1 4 0.143566
+to_upper.sample_test1 0 0
+to_upper.test_to_upper_case 3 0.134253
+AccountTest.TestEmptyAccount 2 0.147084
+AccountTest.TestDeposit 1 0.139684
+AccountTestFixture.TestDeposit 1 0.138811
+AccountTestFixture.TestEmptyAccount 2 0.125989
+AccountTestFixture.Test_setup 1 0.13454
+---

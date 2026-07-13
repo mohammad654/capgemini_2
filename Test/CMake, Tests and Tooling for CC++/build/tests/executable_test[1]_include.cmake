@@ -1,0 +1,5 @@
+if(EXISTS "C:/Capgemini/CMake, Tests and Tooling for CC++/build/tests/executable_test[1]_tests.cmake")
+  include("C:/Capgemini/CMake, Tests and Tooling for CC++/build/tests/executable_test[1]_tests.cmake")
+else()
+  add_test(executable_test_NOT_BUILT executable_test_NOT_BUILT)
+endif()

@@ -1,0 +1,26 @@
+<!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg bg-white navbar-light p-0">
+  <a routerLink="/" class="navbar-brand d-flex align-items-center border-end px-4 px-lg-5">
+    <h2 class="m-0"><i class="fa fa-car text-primary me-2"></i>Drivin</h2>
+  </a>
+  <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarCollapse">
+    <div class="navbar-nav ms-auto p-4 p-lg-0">
+      @for (link of navLinks; track link.path) {
+      <a
+        [routerLink]="link.path"
+        class="nav-item nav-link"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: link.exact }"
+      >
+        {{ link.label }}
+      </a>
+      }
+    </div>
+    <a href="" class="btn btn-primary py-4 px-lg-5 d-none d-lg-block">Get Started<i class="fa fa-arrow-right ms-3"></i></a>
+  </div>
+</nav>
+<!-- Navbar End -->
+<hr>

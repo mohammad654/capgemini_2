@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.11.6 on win32)" generated="2025-03-25T19:08:26.798798" rpa="false" schemaversion="5">
+<suite id="s1" name="Parameterized" source="C:\Capgemini\Test\Robot Framework with Python\test\parameterized\parameterized.robot">
+<test id="s1-t1" name="Run Tests with CSV Data" line="50">
+<kw name="Read CSV File">
+<kw name="Get File" owner="OperatingSystem">
+<msg time="2025-03-25T19:08:27.230147" level="INFO" html="true">Getting file '&lt;a href="file://C:\Capgemini\Test\Robot Framework with Python\test\parameterized\data.csv"&gt;C:\Capgemini\Test\Robot Framework with Python\test\parameterized\data.csv&lt;/a&gt;'.</msg>
+<msg time="2025-03-25T19:08:27.231146" level="INFO">${content} = user1,password1,fail
+rahulshettyacademy,learning,pass
+user2,password2,fail</msg>
+<var>${content}</var>
+<arg>${CSV_FILE}</arg>
+<doc>Returns the contents of a specified file.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.230147" elapsed="0.000999"/>
+</kw>
+<kw name="Split To Lines" owner="String">
+<msg time="2025-03-25T19:08:27.231146" level="INFO">3 lines returned</msg>
+<msg time="2025-03-25T19:08:27.231146" level="INFO">@{lines} = [ user1,password1,fail | rahulshettyacademy,learning,pass | user2,password2,fail ]</msg>
+<var>@{lines}</var>
+<arg>${content}</arg>
+<doc>Splits the given string to lines.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.231146" elapsed="0.000000"/>
+</kw>
+<kw name="Create List" owner="BuiltIn">
+<msg time="2025-03-25T19:08:27.232186" level="INFO">@{data} = [ ]</msg>
+<var>@{data}</var>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.232186" elapsed="0.000000"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Strip String" owner="String">
+<msg time="2025-03-25T19:08:27.232186" level="INFO">${line} = user1,password1,fail</msg>
+<var>${line}</var>
+<arg>${line}</arg>
+<doc>Remove leading and/or trailing whitespaces from the given string.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.232186" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${line}' == ''</arg>
+<arg>Continue For Loop</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.232186" elapsed="0.000995"/>
+</kw>
+<kw name="Split String" owner="String">
+<msg time="2025-03-25T19:08:27.233181" level="INFO">@{row} = [ user1 | password1 | fail ]</msg>
+<var>@{row}</var>
+<arg>${line}</arg>
+<arg>,</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.233181" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>len(@{row}) &lt; 2</arg>
+<arg>Continue For Loop</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.233181" elapsed="0.000000"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${data}</arg>
+<arg>${row}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.233181" elapsed="0.000999"/>
+</kw>
+<var name="${line}">user1,password1,fail</var>
+<status status="PASS" start="2025-03-25T19:08:27.232186" elapsed="0.001994"/>
+</iter>
+<iter>
+<kw name="Strip String" owner="String">
+<msg time="2025-03-25T19:08:27.234180" level="INFO">${line} = rahulshettyacademy,learning,pass</msg>
+<var>${line}</var>
+<arg>${line}</arg>
+<doc>Remove leading and/or trailing whitespaces from the given string.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.234180" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${line}' == ''</arg>
+<arg>Continue For Loop</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.234180" elapsed="0.000000"/>
+</kw>
+<kw name="Split String" owner="String">
+<msg time="2025-03-25T19:08:27.235181" level="INFO">@{row} = [ rahulshettyacademy | learning | pass ]</msg>
+<var>@{row}</var>
+<arg>${line}</arg>
+<arg>,</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.235181" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>len(@{row}) &lt; 2</arg>
+<arg>Continue For Loop</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.235181" elapsed="0.000000"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${data}</arg>
+<arg>${row}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.235181" elapsed="0.000000"/>
+</kw>
+<var name="${line}">rahulshettyacademy,learning,pass</var>
+<status status="PASS" start="2025-03-25T19:08:27.234180" elapsed="0.001001"/>
+</iter>
+<iter>
+<kw name="Strip String" owner="String">
+<msg time="2025-03-25T19:08:27.236180" level="INFO">${line} = user2,password2,fail</msg>
+<var>${line}</var>
+<arg>${line}</arg>
+<doc>Remove leading and/or trailing whitespaces from the given string.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.236180" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${line}' == ''</arg>
+<arg>Continue For Loop</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.236180" elapsed="0.000000"/>
+</kw>
+<kw name="Split String" owner="String">
+<msg time="2025-03-25T19:08:27.236180" level="INFO">@{row} = [ user2 | password2 | fail ]</msg>
+<var>@{row}</var>
+<arg>${line}</arg>
+<arg>,</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.236180" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>len(@{row}) &lt; 2</arg>
+<arg>Continue For Loop</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.236180" elapsed="0.001000"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${data}</arg>
+<arg>${row}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.237180" elapsed="0.000000"/>
+</kw>
+<var name="${line}">user2,password2,fail</var>
+<status status="PASS" start="2025-03-25T19:08:27.235181" elapsed="0.001999"/>
+</iter>
+<var>${line}</var>
+<value>@{lines}</value>
+<status status="PASS" start="2025-03-25T19:08:27.232186" elapsed="0.004994"/>
+</for>
+<return>
+<value>${data}</value>
+<status status="PASS" start="2025-03-25T19:08:27.237180" elapsed="0.000000"/>
+</return>
+<msg time="2025-03-25T19:08:27.237180" level="INFO">${data} = [['user1', 'password1', 'fail'], ['rahulshettyacademy', 'learning', 'pass'], ['user2', 'password2', 'fail']]</msg>
+<var>${data}</var>
+<status status="PASS" start="2025-03-25T19:08:27.229154" elapsed="0.008026"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-03-25T19:08:27.238218" level="INFO">Running test with: ['user1', 'password1', 'fail']</msg>
+<arg>Running test with: ${row}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.238218" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Login Test Should Fail">
+<kw name="Open Browser and fill login form">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:27.241190" level="INFO">Opening browser 'Chrome' to base url 'https://rahulshettyacademy.com/loginpagePractise/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.240188" elapsed="4.549886"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:31.792057" level="INFO">Typing text 'user1' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:31.791065" elapsed="0.209510"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:32.001573" level="INFO">Typing text 'password1' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:32.000575" elapsed="0.186162"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-03-25T19:08:27.239187" elapsed="4.947550"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:32.187738" level="INFO">Clicking button 'id:signInBtn'.</msg>
+<arg>id:signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:32.186737" elapsed="0.137862"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:.alert-danger</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-03-25T19:08:32.325623" elapsed="2.030448"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:34.392653" level="INFO">${result} = Incorrect username/password.</msg>
+<var>${result}</var>
+<arg>${error_message_CSS}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:34.356071" elapsed="0.036582"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>Incorrect username/password.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-03-25T19:08:34.392653" elapsed="0.000000"/>
+</kw>
+<kw name="Element Text Should Not Be" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:34.393652" level="INFO">Verifying element 'css:.alert-danger' does not contain exact text 'Invalid username/password'.</msg>
+<arg>${error_message_CSS}</arg>
+<arg>Invalid username/password</arg>
+<doc>Verifies that element ``locator`` does not contain exact the text ``not_expected``.</doc>
+<status status="PASS" start="2025-03-25T19:08:34.392653" elapsed="0.031010"/>
+</kw>
+<arg>${row}[0]</arg>
+<arg>${row}[1]</arg>
+<status status="PASS" start="2025-03-25T19:08:27.238218" elapsed="7.185445"/>
+</kw>
+<arg>'${row}[2]' == 'fail'</arg>
+<arg>Login Test Should Fail</arg>
+<arg>${row}[0]</arg>
+<arg>${row}[1]</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:27.238218" elapsed="7.185445"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${row}[2]' == 'pass'</arg>
+<arg>Login Test Should Pass</arg>
+<arg>${row}[0]</arg>
+<arg>${row}[1]</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:34.423663" elapsed="0.001039"/>
+</kw>
+<var name="${row}">['user1', 'password1', 'fail']</var>
+<status status="PASS" start="2025-03-25T19:08:27.238218" elapsed="7.186484"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-03-25T19:08:34.424702" level="INFO">Running test with: ['rahulshettyacademy', 'learning', 'pass']</msg>
+<arg>Running test with: ${row}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-03-25T19:08:34.424702" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${row}[2]' == 'fail'</arg>
+<arg>Login Test Should Fail</arg>
+<arg>${row}[0]</arg>
+<arg>${row}[1]</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:34.425699" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Login Test Should Pass">
+<kw name="Open Browser and fill login form">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:34.428669" level="INFO">Opening browser 'Chrome' to base url 'https://rahulshettyacademy.com/loginpagePractise/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-03-25T19:08:34.427655" elapsed="4.699235"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:39.127888" level="INFO">Typing text 'rahulshettyacademy' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:39.127888" elapsed="0.268678"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:39.397565" level="INFO">Typing text 'learning' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:39.396566" elapsed="0.205448"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-03-25T19:08:34.426658" elapsed="5.176319"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:39.604976" level="INFO">Clicking button 'id:signInBtn'.</msg>
+<arg>id:signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:39.603978" elapsed="0.154189"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-03-25T19:08:39.759788" elapsed="2.627484"/>
+</kw>
+<arg>${row}[0]</arg>
+<arg>${row}[1]</arg>
+<status status="PASS" start="2025-03-25T19:08:34.426658" elapsed="7.960614"/>
+</kw>
+<arg>'${row}[2]' == 'pass'</arg>
+<arg>Login Test Should Pass</arg>
+<arg>${row}[0]</arg>
+<arg>${row}[1]</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:34.425699" elapsed="7.961573"/>
+</kw>
+<var name="${row}">['rahulshettyacademy', 'learning', 'pass']</var>
+<status status="PASS" start="2025-03-25T19:08:34.424702" elapsed="7.962570"/>
+</iter>
+<iter>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-03-25T19:08:42.388244" level="INFO">Running test with: ['user2', 'password2', 'fail']</msg>
+<arg>Running test with: ${row}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-03-25T19:08:42.388244" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Login Test Should Fail">
+<kw name="Open Browser and fill login form">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:42.390244" level="INFO">Opening browser 'Chrome' to base url 'https://rahulshettyacademy.com/loginpagePractise/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-03-25T19:08:42.389245" elapsed="5.661384"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:48.051625" level="INFO">Typing text 'user2' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:48.050629" elapsed="0.242425"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:48.293054" level="INFO">Typing text 'password2' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:48.293054" elapsed="0.190386"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-03-25T19:08:42.389245" elapsed="6.094195"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:48.484438" level="INFO">Clicking button 'id:signInBtn'.</msg>
+<arg>id:signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:48.484438" elapsed="0.132339"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>css:.alert-danger</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-03-25T19:08:48.617791" elapsed="2.199343"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:50.852130" level="INFO">${result} = Incorrect username/password.</msg>
+<var>${result}</var>
+<arg>${error_message_CSS}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-25T19:08:50.818162" elapsed="0.033968"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>Incorrect username/password.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-03-25T19:08:50.852130" elapsed="0.000000"/>
+</kw>
+<kw name="Element Text Should Not Be" owner="SeleniumLibrary">
+<msg time="2025-03-25T19:08:50.853166" level="INFO">Verifying element 'css:.alert-danger' does not contain exact text 'Invalid username/password'.</msg>
+<arg>${error_message_CSS}</arg>
+<arg>Invalid username/password</arg>
+<doc>Verifies that element ``locator`` does not contain exact the text ``not_expected``.</doc>
+<status status="PASS" start="2025-03-25T19:08:50.853166" elapsed="0.028605"/>
+</kw>
+<arg>${row}[0]</arg>
+<arg>${row}[1]</arg>
+<status status="PASS" start="2025-03-25T19:08:42.388244" elapsed="8.493527"/>
+</kw>
+<arg>'${row}[2]' == 'fail'</arg>
+<arg>Login Test Should Fail</arg>
+<arg>${row}[0]</arg>
+<arg>${row}[1]</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:42.388244" elapsed="8.493527"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${row}[2]' == 'pass'</arg>
+<arg>Login Test Should Pass</arg>
+<arg>${row}[0]</arg>
+<arg>${row}[1]</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-03-25T19:08:50.881771" elapsed="0.000000"/>
+</kw>
+<var name="${row}">['user2', 'password2', 'fail']</var>
+<status status="PASS" start="2025-03-25T19:08:42.387272" elapsed="8.494499"/>
+</iter>
+<var>${row}</var>
+<value>@{data}</value>
+<status status="PASS" start="2025-03-25T19:08:27.238218" elapsed="23.644548"/>
+</for>
+<status status="PASS" start="2025-03-25T19:08:27.228147" elapsed="23.654619"/>
+</test>
+<doc>This is a test suite for login page</doc>
+<status status="PASS" start="2025-03-25T19:08:26.803797" elapsed="24.080964"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Parameterized" id="s1" pass="1" fail="0" skip="0">Parameterized</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

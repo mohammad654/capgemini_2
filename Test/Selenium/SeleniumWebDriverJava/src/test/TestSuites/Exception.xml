@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="Exception" verbose="1">
+
+    <test name="no_such_element_exception_test">
+        <classes>
+            <class name="org.example.internet.Exception">
+                <methods>
+                    <include name="no_such_element_exception"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="interact_exception">
+        <classes>
+            <class name="org.example.internet.Exception">
+                <methods>
+                    <include name="element_not_interact_exception"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

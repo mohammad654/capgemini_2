@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    
+    <!-- PARENT: spring-boot-starter-parent (v3.4.0)
+         - Provides dependency management and default configurations for Spring Boot
+         - Why: Centralizes version management and best practice configurations -->
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.4.0</version>
+        <relativePath/>
+    </parent>
+    
+    <groupId>com.capgemini</groupId>
+    <artifactId>employeeskills</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <name>Employee Skills Management</name>
+    
+    <properties>
+        <!-- Java Version: 21 - Modern Java with latest language features -->
+        <java.version>21</java.version>
+        <flyway.version>9.22.3</flyway.version>
+    </properties>
+    
+    <dependencies>
+        <!-- 1. spring-boot-starter-web
+             - Definition: Starter for building web applications and RESTful services using Spring MVC with embedded Tomcat
+             - Why: Enables HTTP request/response handling, REST API creation, and runs as standalone web application -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        
+        <!-- 2. spring-boot-starter-data-jpa
+             - Definition: Starter for Spring Data JPA with Hibernate (ORM framework)
+             - Why: Simplifies database operations using Java objects instead of SQL, provides repository pattern for CRUD -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>
+        </dependency>
+        
+        <!-- 3. mysql-connector-j
+             - Definition: JDBC driver for MySQL database connectivity
+             - Why: Provides driver to establish connections between Java application and MySQL database -->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+        
+        <!-- 4. flyway-core (v9.22.3)
+             - Definition: Database migration tool that manages and versions database schema changes
+             - Why: Tracks, versions, and applies database schema changes automatically across all environments -->
+        <dependency>
+            <groupId>org.flywaydb</groupId>
+            <artifactId>flyway-core</artifactId>
+            <version>${flyway.version}</version>
+        </dependency>
+        
+        <!-- 5. flyway-mysql (v9.22.3)
+             - Definition: MySQL-specific support for Flyway migrations (compatible with MySQL 5.5+)
+             - Why: Provides MySQL compatibility and optimizations, handles MySQL-specific SQL syntax -->
+        <dependency>
+            <groupId>org.flywaydb</groupId>
+            <artifactId>flyway-mysql</artifactId>
+            <version>${flyway.version}</version>
+        </dependency>
+        
+        <!-- 6. spring-boot-devtools
+             - Definition: Development-time tools with automatic restart, LiveReload, and dev configurations
+             - Why: Speeds up development by auto-restarting when code changes, improves productivity -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-devtools</artifactId>
+            <scope>runtime</scope>
+            <optional>true</optional>
+        </dependency>
+        
+        <!-- 7. spring-boot-starter-validation
+             - Definition: Java Bean Validation with Hibernate Validator
+             - Why: Enables input validation using annotations (@NotNull, @Size, @Email), ensures data integrity -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-validation</artifactId>
+        </dependency>
+
+        <!-- 8. spring-boot-starter-security
+             - Definition: Spring Security for authentication and authorization
+             - Why: Secures application with authentication (who you are) and authorization (what you can do) -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-security</artifactId>
+        </dependency>
+        
+        <!-- 9. spring-boot-starter-test
+             - Definition: Testing framework with JUnit, Mockito, and AssertJ
+             - Why: Provides comprehensive testing for unit tests, integration tests, and mocking -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- 10. spring-boot-maven-plugin
+                 - Definition: Maven plugin that packages Spring Boot apps as executable JAR/WAR files
+                 - Why: Creates "fat JAR" with all dependencies, simplifies deployment with single executable file -->
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <mainClass>com.capgemini.employeeskills.EmployeeSkillsApplication</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
+
+<!--
+═══════════════════════════════════════════════════════════════════════════════
+PROJECT SUMMARY: Employee Skills Management System
+═══════════════════════════════════════════════════════════════════════════════
+
+This is a comprehensive Spring Boot project for Employee Skills Management with:
+
+✓ WEB LAYER: REST API capabilities with Spring MVC
+✓ DATA LAYER: JPA/Hibernate for ORM, MySQL connectivity
+✓ MIGRATION: Flyway for version-controlled database changes
+✓ SECURITY: Spring Security for authentication/authorization
+✓ VALIDATION: Bean validation for input data integrity
+✓ TESTING: Complete testing framework with JUnit & Mockito
+✓ DEVELOPMENT: Hot reload and auto-restart for faster development
+
+Technology Stack: Spring Boot 3.4.0 | Java 21 | MySQL | Maven
+═══════════════════════════════════════════════════════════════════════════════
+-->

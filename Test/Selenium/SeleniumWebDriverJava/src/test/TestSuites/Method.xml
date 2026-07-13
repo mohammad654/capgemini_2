@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="positive_tests_login_test" verbose="1">
+
+    <test name="login_test">
+        <classes>
+            <class name="org.example.internet.PositiveTests">
+                <methods>
+                    <include name="login_test"/>
+<!--                    <exclude name="incorrectUsernameTest" />-->
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

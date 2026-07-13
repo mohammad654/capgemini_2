@@ -1,0 +1,20 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="SuccessfulLoginBrowser" verbose="1">
+
+    <!--Successful login-->
+    <test name="login_using_chrome">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="username" value="tomsmith"/>
+        <parameter name="password" value="SuperSecretPassword!"/>
+        <parameter name="expectedMessage" value="You logged into a secure area!"/>
+        <classes>
+            <class name="org.Selenium.MainTest">
+                <methods>
+                    <include name="login_test"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

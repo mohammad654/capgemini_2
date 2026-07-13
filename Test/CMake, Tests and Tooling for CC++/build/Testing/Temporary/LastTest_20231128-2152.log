@@ -1,0 +1,29 @@
+Start testing: Nov 28 22:55 W. Europe Standard Time
+----------------------------------------------------------
+1/1 Testing: AllTestsIn
+1/1 Test: AllTestsIn
+Command: "C:/Capgemini/CMake, Tests and Tooling for CC++/build/tests/executable_test.exe"
+Directory: C:/Capgemini/CMake, Tests and Tooling for CC++/build/tests
+"AllTestsIn" start time: Nov 28 22:55 W. Europe Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:/Capgemini/CMake, Tests and Tooling for CC++/googletest/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from sample_test_case
+[ RUN      ] sample_test_case.sample_test
+[       OK ] sample_test_case.sample_test (0 ms)
+[----------] 1 test from sample_test_case (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"AllTestsIn" end time: Nov 28 22:55 W. Europe Standard Time
+"AllTestsIn" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 28 22:55 W. Europe Standard Time

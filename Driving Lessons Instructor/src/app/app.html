@@ -1,0 +1,21 @@
+<app-topbar></app-topbar>
+<app-navbar></app-navbar>
+
+<main class="container-xxl py-4">
+  <div class="route-shell" [@routeAnimations]="getRouteAnimationData(outlet)">
+    <router-outlet #outlet="outlet"></router-outlet>
+  </div>
+</main>
+<!-- <app-contact></app-contact> -->
+<app-footer> </app-footer>
+
+<button
+  type="button"
+  class="btn btn-lg btn-primary btn-lg-square back-to-top"
+  [class.show]="showBackToTop"
+  [class.is-animating]="backToTopAnimating"
+  (click)="scrollToTop()"
+  aria-label="Back to top"
+>
+  <i class="bi bi-arrow-up"></i>
+</button>
